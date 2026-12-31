@@ -13,49 +13,100 @@
         "type": "string"
       },
       "category": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "yesProbPct": {
-        "type": "number"
+        "type": [
+          "number",
+          "null"
+        ]
       },
       "noProbPct": {
-        "type": "number"
+        "type": [
+          "number",
+          "null"
+        ]
       },
       "yesBidPct": {
-        "type": "number"
+        "type": [
+          "number",
+          "null"
+        ]
       },
       "yesAskPct": {
-        "type": "number"
+        "type": [
+          "number",
+          "null"
+        ]
       },
       "spreadPct": {
-        "type": "number"
+        "type": [
+          "number",
+          "null"
+        ]
       },
       "volume24hUsd": {
-        "type": "number"
+        "type": [
+          "number",
+          "null"
+        ]
       },
       "totalVolumeUsd": {
-        "type": "number"
+        "type": [
+          "number",
+          "null"
+        ]
       },
       "liquidityOrOiUsd": {
-        "type": "number"
+        "type": [
+          "number",
+          "null"
+        ]
       },
       "closeDate": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "matchedCounterpartPlatform": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "matchedCounterpartTitle": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "matchedCounterpartYesPct": {
-        "type": "number"
+        "type": [
+          "number",
+          "null"
+        ]
       },
       "crossPlatformEdgePct": {
-        "type": "number"
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "matchedCounterpartUrl": {
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "url": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "fetchedAt": {
         "type": "string"
