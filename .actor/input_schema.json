@@ -1,0 +1,70 @@
+{
+  "title": "Polymarket & Kalshi Prediction Market Scanner Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "platforms": {
+      "title": "Platforms to scan",
+      "type": "array",
+      "description": "Select prediction market platforms to include (polymarket, kalshi).",
+      "editor": "stringList",
+      "default": [
+        "polymarket",
+        "kalshi"
+      ],
+      "prefill": [
+        "polymarket",
+        "kalshi"
+      ]
+    },
+    "searchQuery": {
+      "title": "Keyword filter (optional)",
+      "type": "string",
+      "description": "Filter markets by topic or keyword (e.g., 'Bitcoin', 'Fed', 'AI', 'Election'). Leave empty for all top active markets.",
+      "editor": "textfield",
+      "default": "",
+      "prefill": ""
+    },
+    "minVolume24hUsd": {
+      "title": "Minimum 24h volume (USD)",
+      "type": "number",
+      "description": "Exclude illiquid markets below this 24h volume threshold.",
+      "default": 500,
+      "minimum": 0
+    },
+    "maxSpreadPct": {
+      "title": "Maximum bid-ask spread (%)",
+      "type": "number",
+      "description": "Filter out wide-spread markets when orderbook bid/ask is available (0 = no cap).",
+      "default": 0,
+      "minimum": 0
+    },
+    "sortBy": {
+      "title": "Sort markets by",
+      "type": "string",
+      "description": "Order results by 24h volume, liquidity/open interest, tightest spread, or soonest close date.",
+      "editor": "select",
+      "enum": [
+        "volume24h",
+        "liquidity",
+        "spread",
+        "closingSoon"
+      ],
+      "default": "volume24h"
+    },
+    "findCrossPlatformMatches": {
+      "title": "Detect cross-platform odds discrepancies",
+      "type": "boolean",
+      "description": "Compare Polymarket and Kalshi market titles to surface matched events and cross-platform probability spreads.",
+      "default": true
+    },
+    "maxResults": {
+      "title": "Maximum markets to return",
+      "type": "integer",
+      "description": "Maximum number of structured market records pushed to the dataset.",
+      "default": 40,
+      "minimum": 1,
+      "maximum": 500
+    }
+  }
+}

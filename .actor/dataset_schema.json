@@ -1,0 +1,124 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "platform": {
+        "type": "string"
+      },
+      "marketId": {
+        "type": "string"
+      },
+      "title": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "yesProbPct": {
+        "type": "number"
+      },
+      "noProbPct": {
+        "type": "number"
+      },
+      "yesBidPct": {
+        "type": "number"
+      },
+      "yesAskPct": {
+        "type": "number"
+      },
+      "spreadPct": {
+        "type": "number"
+      },
+      "volume24hUsd": {
+        "type": "number"
+      },
+      "totalVolumeUsd": {
+        "type": "number"
+      },
+      "liquidityOrOiUsd": {
+        "type": "number"
+      },
+      "closeDate": {
+        "type": "string"
+      },
+      "matchedCounterpartPlatform": {
+        "type": "string"
+      },
+      "matchedCounterpartTitle": {
+        "type": "string"
+      },
+      "matchedCounterpartYesPct": {
+        "type": "number"
+      },
+      "crossPlatformEdgePct": {
+        "type": "number"
+      },
+      "url": {
+        "type": "string"
+      },
+      "fetchedAt": {
+        "type": "string"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Prediction Markets Overview",
+      "transformation": {
+        "fields": [
+          "platform",
+          "title",
+          "yesProbPct",
+          "spreadPct",
+          "volume24hUsd",
+          "liquidityOrOiUsd",
+          "crossPlatformEdgePct",
+          "closeDate",
+          "url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "platform": {
+            "label": "Platform",
+            "format": "text"
+          },
+          "title": {
+            "label": "Market Question",
+            "format": "text"
+          },
+          "yesProbPct": {
+            "label": "YES %",
+            "format": "number"
+          },
+          "spreadPct": {
+            "label": "Spread %",
+            "format": "number"
+          },
+          "volume24hUsd": {
+            "label": "24h Vol ($)",
+            "format": "number"
+          },
+          "liquidityOrOiUsd": {
+            "label": "Liq / OI ($)",
+            "format": "number"
+          },
+          "crossPlatformEdgePct": {
+            "label": "X-Platform Edge %",
+            "format": "number"
+          },
+          "closeDate": {
+            "label": "Closes",
+            "format": "text"
+          },
+          "url": {
+            "label": "Market URL",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

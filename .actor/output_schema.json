@@ -1,0 +1,14 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output schema of Polymarket & Kalshi Prediction Market Odds & Arbitrage API",
+  "description": "Normalized live prediction market odds, spreads, volume, liquidity, and cross-platform arbitrage matches.",
+  "type": "object",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Prediction Market Odds & Arbitrage Results",
+      "description": "Structured JSON/CSV records per active prediction market.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
